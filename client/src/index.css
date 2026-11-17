@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-black text-cream antialiased selection:bg-gold selection:text-black;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .gold-underline {
+    position: relative;
+    display: inline-block;
+  }
+  .gold-underline::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background: #C5A059;
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .gold-underline:hover::after {
+    width: 100%;
+  }
+
+  .section {
+    @apply py-20 md:py-32 px-6;
+  }
+
+  .section-title {
+    @apply text-4xl md:text-6xl font-serif font-bold text-cream mb-6;
+  }
+
+  .section-subtitle {
+    @apply text-lg md:text-xl text-goldDark font-serif mb-12 max-w-2xl mx-auto text-center;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-gold text-black font-sans font-semibold text-sm md:text-base tracking-wider rounded-none transition-all duration-300 hover:bg-goldDark hover:scale-105 active:scale-95 border border-gold;
+  }
+
+  .btn-gold-outline {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-transparent text-gold border border-gold font-sans font-semibold text-sm md:text-base tracking-wider rounded-none transition-all duration-300 hover:bg-gold hover:text-black;
+  }
+
+  .card-lift {
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_40px_-10px_rgba(197,160,89,0.35)];
+  }
+
+  .img-zoom {
+    @apply overflow-hidden;
+  }
+  .img-zoom img {
+    @apply transition-transform duration-500 ease-out;
+  }
+  .img-zoom:hover img {
+    @apply scale-110;
+  }
+
+  .glass-navbar {
+    @apply backdrop-blur-md bg-black/80 border-b border-white/5;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gold-text {
+  color: #C5A059;
+}
