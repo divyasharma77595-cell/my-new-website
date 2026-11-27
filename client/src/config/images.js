@@ -38,3 +38,44 @@ export const BUSINESS = {
   reviews: '42',
   years: '3',
 }
+
+// ---------------------------------------------------------------------------
+// Luxury homepage images.
+// PLACEHOLDERS: these are high-quality Unsplash photos used as temporary
+// visuals. Replace them with actual Golden Tree hotel photography before
+// launching the website.
+// ---------------------------------------------------------------------------
+export const LUXURY_IMAGES = {
+  // Hero slider (3 slides)
+  hero1: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?q=85&w=2000&auto=format&fit=crop',
+  hero2: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=85&w=2000&auto=format&fit=crop',
+  hero3: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=85&w=2000&auto=format&fit=crop',
+
+  // Welcome section
+  welcome: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=85&w=1400&auto=format&fit=crop',
+  welcomeDetail: 'https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=85&w=1000&auto=format&fit=crop',
+
+  // Rooms & Suites
+  suite1: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=85&w=1000&auto=format&fit=crop',
+  suite2: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=85&w=1000&auto=format&fit=crop',
+  suite3: 'https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=85&w=1000&auto=format&fit=crop',
+
+  // Experiences
+  pool: 'https://images.unsplash.com/photo-1540541338287-41700207dee6?q=85&w=1200&auto=format&fit=crop',
+  dining: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=85&w=1200&auto=format&fit=crop',
+  spa: 'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=85&w=1200&auto=format&fit=crop',
+  nature: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=85&w=1200&auto=format&fit=crop',
+
+  // Gallery (6 images, mixed sizes)
+  gallery1: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?q=85&w=1000&auto=format&fit=crop',
+  gallery2: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=85&w=1000&auto=format&fit=crop',
+  gallery3: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=85&w=1000&auto=format&fit=crop',
+  gallery4: 'https://images.unsplash.com/photo-1540541338287-41700207dee6?q=85&w=1000&auto=format&fit=crop',
+  gallery5: 'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=85&w=1000&auto=format&fit=crop',
+  gallery6: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=85&w=1000&auto=format&fit=crop',
+
+  // Special offers
+  offer1: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=85&w=1200&auto=format&fit=crop',
+  offer2: 'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?q=85&w=1200&auto=format&fit=crop',
+  offer3: 'https://images.unsplash.com/photo-1584132967334-10e028bd69f7?q=85&w=1200&auto=format&fit=crop',
+}

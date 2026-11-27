@@ -1,6 +1,6 @@
 import { useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import Navbar from './Navbar'
+import Navbar from './luxury/LuxuryNavbar'
 import Footer from './Footer'
 import FloatingWhatsApp from './FloatingWhatsApp'
 

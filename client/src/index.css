@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -9,12 +9,94 @@
     scroll-behavior: smooth;
   }
   body {
-    @apply bg-black text-cream antialiased selection:bg-gold selection:text-black;
+    @apply bg-forest-darker text-ink antialiased selection:bg-champagne selection:text-forest-darker;
     overflow-x: hidden;
+  }
+  ::-webkit-scrollbar {
+    width: 9px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0B1E18;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #C6A56B66;
+    border-radius: 9px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C6A56B;
   }
 }
 
 @layer components {
+  /* ---------- Layout ---------- */
+  .container-lux {
+    @apply max-w-[1280px] mx-auto px-6 md:px-10;
+  }
+
+  /* ---------- Typography ---------- */
+  .eyebrow {
+    @apply inline-flex items-center justify-center gap-3 text-[12px] md:text-[13px] tracking-[0.45em] uppercase font-sans font-semibold text-champagne;
+  }
+  .eyebrow::before {
+    content: '';
+    @apply block w-10 h-[1px] bg-champagne/60;
+  }
+  .eyebrow-center {
+    @apply inline-flex flex-col items-center text-[12px] md:text-[13px] tracking-[0.45em] uppercase font-sans font-semibold text-champagne;
+  }
+  .eyebrow-center::before {
+    content: '';
+    @apply block w-10 h-[1px] bg-champagne/60 mb-2;
+  }
+
+  .display-lux {
+    @apply font-serif font-medium leading-[1.05] tracking-tight;
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn-lux {
+    @apply inline-flex items-center justify-center gap-3 px-10 py-4 bg-champagne text-forest-darker font-sans font-semibold text-[11px] md:text-xs tracking-widest uppercase transition-all duration-300 hover:bg-champagne-light hover:shadow-[0_16px_40px_-12px_rgba(198,165,107,0.55)] active:scale-[0.96] cursor-pointer border-none rounded-none;
+  }
+  .btn-outline-lux {
+    @apply inline-flex items-center justify-center gap-3 px-10 py-4 border border-champagne/70 text-ivory font-sans font-semibold text-[12px] md:text-[14px] tracking-widest uppercase transition-all duration-300 hover:bg-champagne hover:text-forest-darker active:scale-[0.96] cursor-pointer rounded-none backdrop-blur-sm;
+  }
+
+  .btn-know-more {
+    @apply inline-flex items-center justify-center gap-3 px-14 py-5 bg-[#B99A60] text-[#102B23] font-sans font-semibold text-[14px] md:text-[16px] tracking-widest uppercase transition-all duration-500 hover:bg-[#A88549] hover:text-[#0B1E18] active:scale-[0.96] cursor-pointer rounded-none backdrop-blur-sm;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-gold text-black font-sans font-semibold text-sm md:text-base tracking-wider rounded-none transition-all duration-300 hover:bg-goldDark hover:scale-105 active:scale-95 border border-gold cursor-pointer;
+  }
+  .btn-gold-outline {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-transparent text-gold border border-gold font-sans font-semibold text-sm md:text-base tracking-wider rounded-none transition-all duration-300 hover:bg-gold hover:text-black cursor-pointer;
+  }
+  .link-lux {
+    @apply inline-flex items-center gap-3 font-sans font-medium text-xs tracking-widest uppercase text-champagne hover:text-champagne-light transition-colors duration-300 cursor-pointer;
+  }
+
+  /* ---------- Cards ---------- */
+  .card-lux {
+    @apply bg-white border border-forest/10 shadow-[0_24px_60px_-24px_rgba(10,43,35,0.25)] transition-all duration-500;
+  }
+  .card-lux-hover {
+    @apply hover:-translate-y-2 hover:shadow-[0_36px_80px_-28px_rgba(10,43,35,0.35)] hover:border-champagne/50;
+  }
+
+  /* ---------- Forms ---------- */
+  .label-lux {
+    @apply block text-[10px] font-sans font-semibold tracking-widest uppercase text-forest/50 mb-2;
+  }
+  .input-lux {
+    @apply w-full bg-white border border-forest/15 px-4 py-3.5 text-sm text-ink placeholder-forest/30 focus:border-champagne focus:outline-none transition-colors duration-300 rounded-none;
+  }
+  select.input-lux {
+    @apply appearance-none cursor-pointer;
+  }
+  .input-lux-dark {
+    @apply w-full bg-white/5 border border-white/15 px-4 py-3.5 text-sm text-ivory placeholder-ivory/30 focus:border-champagne focus:outline-none transition-colors duration-300 rounded-none;
+  }
+
+  /* ---------- Legacy (used by subpages) ---------- */
   .gold-underline {
     position: relative;
     display: inline-block;
@@ -26,7 +108,7 @@
     bottom: -4px;
     width: 0;
     height: 2px;
-    background: #C5A059;
+    background: #C6A56B;
     transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   }
   .gold-underline:hover::after {
@@ -38,23 +120,19 @@
   }
 
   .section-title {
-    @apply text-4xl md:text-6xl font-serif font-bold text-cream mb-6;
-  }
-
-  .section-subtitle {
-    @apply text-lg md:text-xl text-goldDark font-serif mb-12 max-w-2xl mx-auto text-center;
+    @apply text-4xl md:text-6xl font-serif font-bold text-ivory mb-6;
   }
 
   .btn-gold {
-    @apply inline-flex items-center justify-center px-8 py-4 bg-gold text-black font-sans font-semibold text-sm md:text-base tracking-wider rounded-none transition-all duration-300 hover:bg-goldDark hover:scale-105 active:scale-95 border border-gold;
+    @apply inline-flex items-center justify-center px-8 py-4 bg-gold text-black font-sans font-semibold text-sm md:text-base tracking-wider rounded-none transition-all duration-300 hover:bg-goldDark hover:scale-105 active:scale-95 border border-gold cursor-pointer;
   }
 
   .btn-gold-outline {
-    @apply inline-flex items-center justify-center px-8 py-4 bg-transparent text-gold border border-gold font-sans font-semibold text-sm md:text-base tracking-wider rounded-none transition-all duration-300 hover:bg-gold hover:text-black;
+    @apply inline-flex items-center justify-center px-8 py-4 bg-transparent text-gold border border-gold font-sans font-semibold text-sm md:text-base tracking-wider rounded-none transition-all duration-300 hover:bg-gold hover:text-black cursor-pointer;
   }
 
   .card-lift {
-    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_40px_-10px_rgba(197,160,89,0.35)];
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_40px_-10px_rgba(198,165,107,0.35)];
   }
 
   .img-zoom {
@@ -68,7 +146,7 @@
   }
 
   .glass-navbar {
-    @apply backdrop-blur-md bg-black/80 border-b border-white/5;
+    @apply backdrop-blur-md bg-forest-darker/80 border-b border-white/10;
   }
 
   .reveal {
@@ -82,5 +160,42 @@
 }
 
 .gold-text {
-  color: #C5A059;
+  color: #C6A56B;
+}
+
+/* Elegant thin divider */
+.lux-divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.lux-divider::before,
+.lux-divider::after {
+  content: '';
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(to right, transparent, rgba(198, 165, 107, 0.5), transparent);
+}
+
+/* Hide number input spinners */
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+/* Date inputs */
+input[type='date']::-webkit-calendar-picker-indicator {
+  opacity: 0.55;
+  cursor: pointer;
+}
+
+/* Video hero */
+.hero-video {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
 }
