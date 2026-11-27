@@ -1,7 +1,8 @@
 import { Helmet } from 'react-helmet-async'
 import Layout from '../components/Layout'
 import HeroVideo from '../components/luxury/HeroVideo'
-import BookingBar from '../components/luxury/BookingBar'
+import LuxuryIntroSection from '../components/home/LuxuryIntroSection'
+import StayAndRevelSection from '../components/home/StayAndRevelSection'
 import WelcomeSection from '../components/home/WelcomeSection'
 import RoomsSection from '../components/home/RoomsSection'
 import ExperiencesSection from '../components/home/ExperiencesSection'
@@ -29,7 +30,8 @@ export default function Home() {
       </Helmet>
 
       <HeroVideo />
-      <BookingBar />
+      <LuxuryIntroSection />
+      <StayAndRevelSection />
       <WelcomeSection />
       <RoomsSection />
       <ExperiencesSection />
