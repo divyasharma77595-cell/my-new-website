@@ -1,5 +1,6 @@
 import { useState, useCallback } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { ScrollReveal } from '../ScrollReveal'
 import { LUXURY_IMAGES } from '../../config/images'
@@ -110,12 +111,12 @@ export default function StayAndRevelSection() {
                       <div className="flex items-center gap-2 text-[#102B23]/50 text-[10px] md:text-xs tracking-widest font-sans uppercase">
                         <span className="font-serif font-medium text-[#102B23]">{suite.guests}</span>
                       </div>
-                      <button
-                        onClick={() => window.location.href = '/rooms'}
+                      <Link
+                        to="/rooms"
                         className="flex items-center gap-2 border border-[#C6A56B]/30 bg-[#102B23]/5 text-[#C6A56B] text-[10px] md:text-xs tracking-widest font-sans font-semibold px-4 py-2 rounded-sm hover:bg-[#C6A56B] hover:text-[#102B23] transition-all duration-300"
                       >
                         View Suite <ChevronRight size={14} strokeWidth={1.5} />
-                      </button>
+                      </Link>
                     </div>
                   </div>
                 </div>
@@ -135,12 +136,12 @@ export default function StayAndRevelSection() {
         {/* View All */}
         <ScrollReveal delay={0.3}>
           <div className="text-center mt-12 md:mt-16">
-            <a
-              href="/rooms"
+            <Link
+              to="/rooms"
               className="inline-flex items-center gap-2 border border-[#C6A56B]/40 bg-[#102B23]/5 text-[#C6A56B] font-sans font-semibold text-xs md:text-sm tracking-widest uppercase px-8 py-4 rounded-sm hover:bg-[#C6A56B] hover:text-[#102B23] transition-all duration-300"
             >
               Explore All Suites <ChevronRight size={16} strokeWidth={1.5} />
-            </a>
+            </Link>
           </div>
         </ScrollReveal>
       </div>

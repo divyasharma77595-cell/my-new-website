@@ -26,7 +26,7 @@ export default function Home() {
           content="Experience Luxury. Embrace Nature. Discover exceptional hospitality, beautiful surroundings and unforgettable stays at Golden Tree."
         />
         <meta property="og:type" content="website" />
-        <link rel="canonical" href="/" />
+        <link rel="canonical" href="/my-new-website/" />
       </Helmet>
 
       <HeroVideo />

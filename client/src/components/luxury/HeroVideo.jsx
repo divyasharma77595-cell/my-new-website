@@ -14,7 +14,7 @@ export default function HeroVideo() {
         className="hero-video absolute inset-0 w-full h-full object-cover"
         aria-label="Golden Tree hotel hero background"
       >
-        <source src="/videos/hero-background.mp4" type="video/mp4" />
+        <source src={`${import.meta.env.BASE_URL}videos/hero-background.mp4`} type="video/mp4" />
       </video>
 
       {/* Sophisticated dark cinematic gradient overlay */}
